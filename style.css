@@ -1,0 +1,73 @@
+/* Stadtlandfuchs legal pages. Colors from the app palette (src/theme/tokens.ts). */
+:root {
+  color-scheme: light dark;
+  --surface: #FFF5E4;
+  --raised: #FFFFFF;
+  --line: #F3E4C8;
+  --outline: #1B1630;
+  --ink: #1B1630;
+  --muted: #62577A;
+  --accent: #A8430A;
+  --link: #2A5BC7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #231E33;
+    --raised: #312A45;
+    --line: #3D3556;
+    --outline: #0E0A18;
+    --ink: #FFF5E4;
+    --muted: #C3B9D9;
+    --accent: #FF9F63;
+    --link: #7FB2FF;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.2rem; line-height: 1.3; margin: 2rem 0 0.5rem; color: var(--accent); }
+
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+
+.meta { color: var(--muted); }
+
+.card {
+  background: var(--raised);
+  border: 2.5px solid var(--outline);
+  border-radius: 20px;
+  box-shadow: 4px 4px 0 var(--outline);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 4px; }
+
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 0 0 0.5rem; }
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+footer a { margin-right: 1rem; }
